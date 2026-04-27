@@ -1,0 +1,6 @@
+{
+  "name": "Neon Rhythm Snake",
+  "description": "A dark neon cyberpunk Snake game integrated with a lo-fi music player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
